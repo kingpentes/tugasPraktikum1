@@ -1,0 +1,9 @@
+.docker-digital-ocean/config.json
+.docker-digital-ocean/*.json
+*.log
+*.typ
+docker dockerfile.pptx.pdf
+MATERI_IMPLEMENTASI.md
+.docker-digital-ocean/*.md
+pdf_images/*
+pdf_content.txt
